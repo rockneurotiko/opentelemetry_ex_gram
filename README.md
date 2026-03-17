@@ -1,8 +1,8 @@
 # OpentelemetryExGram
 
 ![CI](https://github.com/rockneurotiko/opentelemetry_ex_gram/actions/workflows/ci.yml/badge.svg)
-[![Package](https://img.shields.io/hexpm/v/opentelemetry_ex_gram.svg)](https://hex.pm/packages/opentelemetry_ex_gram)
-[![Documentation](http://img.shields.io/badge/hex.pm-docs-green.svg?style=flat)](https://hexdocs.pm/opentelemetry_ex_gram)
+[![Package](https://img.shields.io/hexpm/v/opentelemetry_ex_gram.svg?logo=elixir)](https://hex.pm/packages/opentelemetry_ex_gram)
+[![Documentation](http://img.shields.io/badge/hex.pm-docs-green.svg?style=flat&logo=elixir)](https://hexdocs.pm/opentelemetry_ex_gram)
 
 OpenTelemetry instrumentation for [ExGram](https://github.com/rockneurotiko/ex_gram) Telegram bots.
 
