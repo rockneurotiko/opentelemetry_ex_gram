@@ -1,5 +1,10 @@
 # OpentelemetryExGram
 
+[![Hex.pm](https://img.shields.io/hexpm/v/opentelemetry_ex_grm.svg)](http://hex.pm/packages/opentelemetry_ex_gram)
+[![Documentation](https://img.shields.io/badge/documentation-4B275F?logo=elixir)](https://hexdocs.pm/opentelemetry_ex_gram)
+[![Build Status](https://github.com/rockneurotiko/opentelemetry_ex_gram/actions/workflows/ci.yml/badge.svg)](https://github.com/rockneurotiko/opentelemetry_ex_gram/actions/workflows/ci.yml)
+
+
 OpenTelemetry instrumentation for [ExGram](https://github.com/rockneurotiko/ex_gram) Telegram bots.
 
 Attaches to ExGram's telemetry events and creates OpenTelemetry spans for update processing, handler execution, middleware, outbound API requests, and polling cycles.
